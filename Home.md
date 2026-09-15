@@ -78,7 +78,7 @@ The Puerto Galera Billiard League is a Laravel-based web application designed to
 
 ### Technology Stack
 
-- **Backend**: Laravel 12, PHP 8.3
+- **Backend**: Laravel 12, PHP 8.4
 - **Frontend**: Livewire 3, Tailwind CSS, Alpine.js
 - **Database**: MySQL 8.0+
 - **Cache/Queue**: Redis 6.0+
